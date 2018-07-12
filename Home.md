@@ -1,1 +1,3 @@
-Welcome to the note-card wiki!
+# Note Card
+
+Selamat datang di repository note card.
